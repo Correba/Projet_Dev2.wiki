@@ -1,15 +1,15 @@
 # Présentation du client
-
+Le client **XXXX** fait partie des effectifs de la police de Bruxelles depuis quinze ans, ce qui lui a valu le titre d'inspecteur. Le client est un passionné de films policiers, portant un intérêt particulier à l'art de déduire l'identité du coupable à travers les preuves mises à sa disposition.  
 
 # Présentation du projet
 ### **Contexte**  
-
+Le client exprime le besoin d'un outil pour l'assister dans ses enquêtes. Il désire avoir la capacité de filtrer l'excès d'informations reçues à chaque enquête, informations qui ne sont généralement pas classées et sont très probablement en grande partie non pertinentes. Pour répondre à ce besoin, le client a sollicité l'expertise de **ALEXANDRE BRUGGER**, **HUGO TROONBEECKX**, et **MATEO VERBIEST**.  
 
 ### **Objectifs**  
-
+Le projet doit permettre l'encodage de nouvelles enquêtes ainsi que de leurs preuves ou de toute autre information correspondante. Une fois ces informations encodées, le programme doit être capable de trouver et de signaler les possibles corrélations entre elles. L'une des parties les plus importantes de ce projet est l'encodage et la manipulation correcte des preuves, qui ne sont pas toutes de la même nature. Le projet devrait être capable de trier ces informations selon certains critères tels que la date à laquelle elles se sont produites ou même le lieu.
 
 # Utilisateur
-
+L'utilisateur principal de ce projet est le client **XXXX**. Il ne possède aucune connaissance en programmation Python et n'est donc pas en mesure de prendre en charge le programme après son déploiement. Cependant, il bénéficie d'une vaste expertise dans le domaine des enquêtes criminelles grâce à ses quinze années d'expérience en tant qu'inspecteur au sein de la police de Bruxelles.  
 
 # Fonctionnalité
 * **Fonctionnalité 1**
@@ -31,7 +31,7 @@
 
 
 # Contraintes
-
+Le client requiert le développement du projet en langage Python.
 
 # Gestion du projet
 1.  **Modèle de développement**  
