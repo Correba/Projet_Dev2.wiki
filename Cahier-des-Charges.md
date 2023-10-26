@@ -33,17 +33,17 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 
 **Description :** L'outil est équipé d'un générateur de graphiques qui permet de faire des liens/corrélations entre les différents éléments dont l'inspecteur dispose sur son enquête. Cela lui permet de récolter de nouvelles pistes qui pourrait le faire avancer sur son enquête.
 
-**Type d'utilisateur :** les inspecteurs
+**Type d'utilisateur :** Les inspecteurs
 
 **Priorité :** Moyenne
 
-### Organisation chronologique 
+### Chronologie des évènements
 
-**Description :** l'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
+**Description :** L'outil propose une interface qui montre la chronologie des évènements survenus lors d'une enquête. Cela permet à l'enquêteur de réorganiser son travail et à potentiellement trouver de nouvelles pistes.
 
-**Type d'utilisateur :** les inspecteurs
+**Type d'utilisateur :** Les inspecteurs
 
-**Priorité :** Haute
+**Priorité :** Moyenne
 
 # Exigences non fonctionnelles
 - L'esthétique du programme est conçue dans le style de la police ou de Sherlock, afin de le distinguer plus aisément des autres.
