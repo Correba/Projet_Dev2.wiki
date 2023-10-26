@@ -8,10 +8,10 @@ Le client exprime le besoin d'un outil pour l'assister dans ses enquêtes. Il d�
 ### **Objectifs**  
 Le projet doit permettre l'encodage de nouvelles enquêtes ainsi que de leurs preuves ou de toute autre information correspondante. Une fois ces informations encodées, le programme doit être capable de trouver et de signaler les possibles corrélations entre elles. L'une des parties les plus importantes de ce projet est l'encodage et la manipulation correcte des preuves, qui ne sont pas toutes de la même nature. Le projet devrait être capable de trier ces informations selon certains critères tels que la date à laquelle elles se sont produites ou même le lieu.
 
-# Utilisateur
+# Profil des utilisateurs
 L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne possède aucune connaissance en programmation Python et n'est donc pas en mesure de prendre en charge le programme après son déploiement. Cependant, il bénéficie d'une vaste expertise dans le domaine des enquêtes criminelles grâce à ses quinze années d'expérience en tant qu'inspecteur au sein de la police de Bruxelles.  
 
-# Fonctionnalité
+# Fonctionnalités
 * **Fonctionnalité 1**
 
 
@@ -27,7 +27,7 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 * **Fonctionnalité 5**  
 
 
-# Exigences non-fonctionnelles
+# Exigences non fonctionnelles
 - L'esthétique du programme est conçue dans le style de la police ou de Sherlock, afin de le distinguer plus aisément des autres.
 
 - Les enquêtes en cours sont accompagnées d'un afficheur d'état, offrant la possibilité de suivre leur progression.
