@@ -28,7 +28,9 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 
 
 # Exigences non-fonctionnelles
+- Le visuel du programme est dans le thème de la police ou de Sherlock pour pouvoir plus facilement le différencier des autres.
 
+- Les enquêtes en cours sont accompagnés d'un code couleur pour savoir où en est l'avancement.
 
 # Contraintes
 Le client requiert le développement du projet en langage Python.
@@ -48,4 +50,4 @@ Le projet doit être terminer pour mi décembre 2023. Le projet sera développer
 > **Semaine VII :** Déploiement du projet et reunion avec le client.  
 
 3. **MVP**  
-Pour la première itération de ce projet, nous développerons un programme simple qui présentera adéquatement l’essence du projet. Cette itération consistera à encoder de nouvelles enquêtes ainsi que leurs informations pertinentes tel que : les suspects, les lieux, les  preuves (photos, objets, empreintes, échantillons ADN, etc…), les interrogatoires et les enregistrements audio. Une fois tout cela encodé, le programme pourra afficher les enquêtes en cours et leurs informations correspondantes qui viennent d'être encodées. 
+Pour la première itération de ce projet, nous développerons un programme simple qui présentera l’essence du projet de manière adéquate. Cette itération consistera à encoder de nouvelles enquêtes ainsi que leurs informations pertinentes telles que : les suspects, les lieux, les preuves (photos, objets, empreintes, échantillons ADN, etc.), les interrogatoires et les enregistrements audio. Ensuite, le programme pourra afficher les enquêtes en cours et leurs informations correspondantes qui viennent d'être encodées.
