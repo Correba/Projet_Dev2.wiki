@@ -12,16 +12,15 @@ Le projet doit permettre l'encodage de nouvelles enquêtes ainsi que de leurs pr
 L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne possède aucune connaissance en programmation Python et n'est donc pas en mesure de prendre en charge le programme après son déploiement. Cependant, il bénéficie d'une vaste expertise dans le domaine des enquêtes criminelles grâce à ses quinze années d'expérience en tant qu'inspecteur au sein de la police de Bruxelles.  
 
 # Fonctionnalités
-* **Fonctionnalité 1**
+* **Affichage des enquêtes :** l'application affichera toutes les enquêtes en cours dans l'ordre dans lequel l'enquête a été encodée, l'état de l'enquête y sera aussi affiché à l'aide d'un indicateur.
+
+* **Encodage et affichage de chaque dossier d'enquête :** durant l'encodage du dossier d'enquête, une fiche des suspects, ainsi que les preuves et les photos y seront ajoutés.
 
 
-* **Fonctionnalité 2**  
-
-
-* **Fonctionnalité 3**  
+* **Générateur de graphique :** chaque dossier d'enquête contiendra un graphique montrant les liens entre les preuves.
   
 
-* **Fonctionnalité 4**  
+* **Organisation chronologique :** tous les évènements du dossier d'enquête seront triés de façon chronologique.  
 
 
 * **Fonctionnalité 5**  
