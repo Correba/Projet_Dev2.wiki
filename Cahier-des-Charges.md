@@ -29,15 +29,15 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 **Priorité :** Haute
 
 
-###  **Générateur de graphique :** chaque dossier d'enquête contient un graphique montrant les liens entre les preuves.
+### Générateur de graphiques
 
-**Description :** l'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
+**Description :** L'outil est équipé d'un générateur de graphiques qui permet de faire des liens/corrélations entre les différents éléments dont l'inspecteur dispose sur son enquête. Cela lui permet de récolter de nouvelles pistes qui pourrait le faire avancer sur son enquête.
 
 **Type d'utilisateur :** les inspecteurs
 
-**Priorité :** Haute
+**Priorité :** Moyenne
 
-###  **Organisation chronologique :** tous les évènements du dossier d'enquête sont triés de façon chronologique.  
+### Organisation chronologique 
 
 **Description :** l'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
 
