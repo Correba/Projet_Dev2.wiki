@@ -41,3 +41,4 @@ Le projet sera développé en suivant la méthodologie SCRUM de l'approche Agile
 
 
 3. **MVP**  
+Pour la première itération de ce projet, nous développerons un programme simple qui pourra présenter adéquatement l’essence du projet. Cette itération consistera à encoder de nouvelles enquête ainsi que leur information pertinentes tel que : Les suspects, les lieux, les  preuves (photos, objets, empreintes, échantillons ADN, etc…), les interrogatoires, les enregistrements audio. Une fois tout cela encoder, le programme aura la possibilité d’affiche les enquête et les autres informations encoder.  
