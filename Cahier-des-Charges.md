@@ -40,12 +40,12 @@ Le projet sera développé en suivant la méthodologie SCRUM de l'approche Agile
 2.  **Plan du projet**  
 Le projet doit être terminer pour mi décembre 2023. Le projet sera développer en itération de une semaine et trois reunion seront organisez pour discuter de l'avancement du projet.  
 > **Semaine I :** Un cahier des charges et une première reunion avec le client sera réaliser.  
-> **Semaine II :** Réalisation de la MVP et demonstration de son fonctionnement au client
-> **Semaine III :** Réalisation et présentation d'un schéma UML du projet.
-> **Semaine IV :** Réalisation des fonctionnalités principales du projet et mise au point avec le client.
-> **Semaine V :** Démonstration du fonctionnement du programme au client et premières corrections éventuelle.
-> **Semaine VI :** Test plus approfondi du programme et correction de bug.
-> **Semaine VII :** Déploiement du projet et reunion avec le client.
+> **Semaine II :** Réalisation de la MVP et demonstration de son fonctionnement au client.  
+> **Semaine III :** Réalisation et présentation d'un schéma UML du projet.  
+> **Semaine IV :** Réalisation des fonctionnalités principales du projet et mise au point avec le client.  
+> **Semaine V :** Démonstration du fonctionnement du programme au client et premières corrections éventuelle.  
+> **Semaine VI :** Test plus approfondi du programme et correction de bug.  
+> **Semaine VII :** Déploiement du projet et reunion avec le client.  
 
 3. **MVP**  
 Pour la première itération de ce projet, nous développerons un programme simple qui présentera adéquatement l’essence du projet. Cette itération consistera à encoder de nouvelles enquêtes ainsi que leurs informations pertinentes tel que : les suspects, les lieux, les  preuves (photos, objets, empreintes, échantillons ADN, etc…), les interrogatoires et les enregistrements audio. Une fois tout cela encodé, le programme pourra afficher les enquêtes en cours et leurs informations correspondantes qui viennent d'être encodées. 
