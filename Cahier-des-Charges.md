@@ -14,7 +14,7 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 # Fonctionnalités
 * **Affichage des enquêtes :** l'application affichera toutes les enquêtes en cours dans l'ordre dans lequel l'enquête a été encodée, l'état de l'enquête y sera aussi affiché à l'aide d'un indicateur.
 
-* **Encodage et affichage de chaque dossier d'enquête :** durant l'encodage du dossier d'enquête, une fiche des suspects, ainsi que les preuves et les photos y seront ajoutés.
+* **Encodage et affichage de chaque dossier d'enquête :** durant l'encodage du dossier d'enquête, une fiche des suspects, ainsi que les preuves et les photos y pourront être ajoutés.
 
 
 * **Générateur de graphique :** chaque dossier d'enquête contiendra un graphique montrant les liens entre les preuves.
