@@ -36,10 +36,10 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 Le client requiert le développement du projet en langage Python.
 
 # Gestion du projet
-1.  **Modèle de développement**  
+### **Modèle de développement**  
 Le projet sera développé en suivant la méthodologie SCRUM de l'approche Agile. Au cours de la première semaine du projet, une version minimale viable (MVP) sera élaborée. Cette étape a pour objectif de démontrer le fonctionnement de l'application et se qu'elle peut apporter au client. 
   
-2.  **Plan du projet**  
+### **Plan du projet**  
 Le projet doit être terminer pour mi décembre 2023. Le projet sera développer en itération de une semaine et trois reunion seront organisez pour discuter de l'avancement du projet.  
 > **Semaine I :** Un cahier des charges et une première reunion avec le client sera réaliser.  
 > **Semaine II :** Réalisation de la MVP et demonstration de son fonctionnement au client.  
@@ -49,5 +49,5 @@ Le projet doit être terminer pour mi décembre 2023. Le projet sera développer
 > **Semaine VI :** Test plus approfondi du programme et correction de bug.  
 > **Semaine VII :** Déploiement du projet et reunion avec le client.  
 
-3. **MVP**  
+### **MVP**  
 Pour la première itération de ce projet, nous développerons un programme simple qui présentera l’essence du projet de manière adéquate. Cette itération consistera à encoder de nouvelles enquêtes ainsi que leurs informations pertinentes telles que : les suspects, les lieux, les preuves (photos, objets, empreintes, échantillons ADN, etc.), les interrogatoires et les enregistrements audio. Ensuite, le programme pourra afficher les enquêtes en cours et leurs informations correspondantes qui viennent d'être encodées.
