@@ -30,7 +30,7 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 # Exigences non-fonctionnelles
 - Le visuel du programme est dans le thème de la police ou de Sherlock pour pouvoir plus facilement le différencier des autres.
 
-- Les enquêtes en cours sont accompagnés d'un code couleur pour savoir où en est l'avancement.
+- Les enquêtes en cours sont accompagnés d'un afficheur d'état permettant de connaitre leur avancement.
 
 # Contraintes
 Le client requiert le développement du projet en langage Python.
