@@ -14,21 +14,36 @@ L'utilisateur principal de ce projet est le client **MARTIN DURANT**. Il ne poss
 # Fonctionnalités
 ### Affichage des enquêtes
 
+**Description :** L'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
+
+**Type d'utilisateur :** Les inspecteurs
+
+**Priorité :** Haute
+
+### Encodage des évidences d'une enquête
+
+**Description :** L'outil permet d'encoder et de regrouper des preuves, suspects, lieux, photos, objets, empreintes, interrogatoires, enregistrements audio, ou encore des échantillons ADN dans un dossier sur une enquête. Toutes ces informations sont affichées et sont donc visibles par l'inspecteur lorsqu'il entre dans le dossier portant sur l'enquête sur laquelle il travaille.
+
+**Type d'utilisateur :** Les inspecteurs
+
+**Priorité :** Haute
+
+
+###  **Générateur de graphique :** chaque dossier d'enquête contient un graphique montrant les liens entre les preuves.
+
 **Description :** l'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
 
 **Type d'utilisateur :** les inspecteurs
 
 **Priorité :** Haute
 
-###  **Encodage des évidences d'une enquête :** durant l'encodage du dossier d'enquête, une fiche des suspects, ainsi que les preuves et les photos y peuvent être ajoutés.
-
-
-###  **Générateur de graphique :** chaque dossier d'enquête contient un graphique montrant les liens entre les preuves.
-  
-
 ###  **Organisation chronologique :** tous les évènements du dossier d'enquête sont triés de façon chronologique.  
 
+**Description :** l'outil regroupe et affiche sur une interface graphique toutes les enquêtes de l'inspecteur. Chaque enquête est accompagnée d'un indicateur d'état pour connaitre l'avancement de celle-ci. L'inspecteur peut donc différencier ses enquêtes en cours de ses enquêtes terminées.
 
+**Type d'utilisateur :** les inspecteurs
+
+**Priorité :** Haute
 
 # Exigences non fonctionnelles
 - L'esthétique du programme est conçue dans le style de la police ou de Sherlock, afin de le distinguer plus aisément des autres.
