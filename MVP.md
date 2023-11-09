@@ -9,7 +9,7 @@ Le programme aura également la possibilité d'afficher toutes les enquêtes et 
 
 [https://github.com/Correba/Projet_Dev2/blob/main/MVP/MVP.py](https://github.com/Correba/Projet_Dev2/blob/main/MVP/MVP.py)
 
-## Manuel d'utilisation du MVP
+## Mode d'emploi du MVP
 
 usage: MVP.py [-h] [--name name] [--affichage] [--preuve preuve]
 
