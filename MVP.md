@@ -13,13 +13,16 @@ Le programme aura également la possibilité d'afficher toutes les enquêtes et 
 
 usage: MVP.py [-h] [--name name] [--affichage] [--preuve preuve]
 
-Ce programme permet d'encoder des nouvelles enquêtes et d'encoder des preuves dans une enquête en particulier. Il permet également d'afficher       
-toutes les enquêtes ainsi que leur informations respectives.
+Ce programme permet d'encoder des nouvelles enquêtes et d'encoder des preuves dans une enquête en particulier. Il permet également d'afficher toutes les enquêtes ainsi que leur informations respectives.
 
 options:
+
   -h, --help       show this help message and exit
+
   --name name      le nom de l'enquête a créer ou le nom de l'enquête où il faut ajouter une preuve
+
   --affichage      affiche les enquêtes et leurs informations respectives
+
   --preuve preuve  le nom de la preuve qui est ajoutée à une enquête
 
 
