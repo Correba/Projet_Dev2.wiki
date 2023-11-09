@@ -24,6 +24,6 @@ options:
 
 >   --preuve preuve  ->  le nom de la preuve qui est ajoutée à une enquête choisie avec --name
 
-## Vidéo de demo
+## Vidéo de démo
 
 [https://ephec-my.sharepoint.com/:v:/g/personal/he202245_students_ephec_be/Ee2jwlwcQ_ZBtqfqvUYCa3QBHztZEfYBIgrFIDaAWG9iIA?e=udoXxB](https://ephec-my.sharepoint.com/:v:/g/personal/he202245_students_ephec_be/Ee2jwlwcQ_ZBtqfqvUYCa3QBHztZEfYBIgrFIDaAWG9iIA?e=udoXxB)
