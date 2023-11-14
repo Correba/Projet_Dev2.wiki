@@ -6,7 +6,7 @@
 
 La classe **"Enquête"** est la classe principale de l'application, elle représente une enquête. Elle contient 4 attributs : **"nom"**, qui est le nom de l'enquête, **"preuve"**, qui est une liste contenant toutes les preuves relatives à l'enquête, **"personnage"**, qui est une liste contenant toutes les personnes relatives à l'enquête, et **"etat"**, qui est un indicateur d'état de l'enquête.
 
-
+***
 
 La classe **"Personne"** représente une personne. Elle contient 4 attributs : **"nom"**, qui est le nom de la personne, **"prenom"**, qui est le prénom de la personne, **"date_naissance"**, qui est la date de naissance de la personne, et **"sexe"**, qui est le sexe de la personne.
 
