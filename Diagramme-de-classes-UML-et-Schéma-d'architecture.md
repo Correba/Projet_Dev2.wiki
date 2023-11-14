@@ -30,6 +30,6 @@ La classe "Echantillon" hérite de la classe "Preuve" et représente un échanti
 
 ![Schéma d'architecture](https://github.com/Correba/Projet_Dev2/blob/main/Diagramme/schema_architecture.png)
 
-**Explicatif :**
+### Explicatif
 
 L'utilisateur pourra utiliser l'application à partir de son poste d'ordinateur à son bureau. L'application utilisera une base de données qui stockera les informations relatives aux enquêtes telles que leur nom, preuves, suspects, indicateur d'état, ...
