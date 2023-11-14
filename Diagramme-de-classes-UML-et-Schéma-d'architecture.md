@@ -2,7 +2,7 @@
 
 ![Diagramme de classes UML](https://github.com/Correba/Projet_Dev2/blob/main/Diagramme/Classe%20UML.png)
 
-**Explicatif :**
+### Explicatif
 
 La classe "Enquête" est la classe principale de l'application, elle représente une enquête. Elle contient 4 attributs : "nom", qui est le nom de l'enquête, "preuve", qui est une liste contenant toutes les preuves relatives à l'enquête, "personnage", qui est une liste contenant toutes les personnes relatives à l'enquête, et "etat", qui est un indicateur d'état de l'enquête.
 
