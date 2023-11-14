@@ -1,6 +1,10 @@
 # Diagramme de classes UML
 
-![Diagramme UML](https://github.com/Correba/Projet_Dev2/blob/main/Diagramme/Classe%20UML.png)
+![Diagramme de classes UML](https://github.com/Correba/Projet_Dev2/blob/main/Diagramme/Classe%20UML.png)
+
+**Explicatif :**
+
+
 
 # Schéma d'architecture
 
