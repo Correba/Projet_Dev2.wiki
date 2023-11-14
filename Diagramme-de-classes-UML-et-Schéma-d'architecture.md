@@ -16,15 +16,15 @@ La classe **"Temoin"** hérite de la classe **"Personne"** et représente un té
 
 La classe **"Victime"** hérite de la classe **"Temoin"** et représente une victime. Elle contient 8 attributs : les 4 provenant de la classe **"Personne"**, les 2 provenant de la classe **"Temoin"**, **"condition"**, qui explique dans quel état elle est physiquement et psychologiquement, et **"circonstances"**, qui explique dans quelles circonstances elle se trouvait lors du crime.
 
-La classe "Preuve" représente une preuve. Elle contient 3 attributs : "nom", qui est le nom de la preuve, "description", qui explique ce qu'est la preuve, et "date", qui est la date à laquelle la preuve a été trouvée.
+La classe **"Preuve"** représente une preuve. Elle contient 3 attributs : **"nom"**, qui est le nom de la preuve, **"description"**, qui explique ce qu'est la preuve, et **"date"**, qui est la date à laquelle la preuve a été trouvée.
 
-La classe "Enregistrement" hérite de la classe "Preuve" et représente un enregistrement audio ou un interrogatoire. Elle contient 5 attributs : les 3 provenant de la classe "Preuve", "fichier", qui contient l'enregistrement, et "type", qui permet de savoir s'il s'agit d'un enregistrement audio ou d'un interrogatoire.
+La classe **"Enregistrement"** hérite de la classe **"Preuve"** et représente un enregistrement audio ou un interrogatoire. Elle contient 5 attributs : les 3 provenant de la classe **"Preuve"**, **"fichier"**, qui contient l'enregistrement, et **"type"**, qui permet de savoir s'il s'agit d'un enregistrement audio ou d'un interrogatoire.
 
-La classe "Photo" hérite de la classe "Preuve" et représente une photo. Elle contient 4 attributs : les 3 provenant de la classe "Preuve", et "lieu", qui permet de savoir où la photo a été prise.
+La classe **"Photo"** hérite de la classe **"Preuve"** et représente une photo. Elle contient 4 attributs : les 3 provenant de la classe **"Preuve"**, et **"lieu"**, qui permet de savoir où la photo a été prise.
 
-La classe "Objet" hérite de la classe "Preuve" et représente un objet. Elle contient 4 attributs : les 3 provenant de la classe "Preuve", et "lieu", qui permet de savoir où l'objet a été trouvé.
+La classe **"Objet"** hérite de la classe **"Preuve"** et représente un objet. Elle contient 4 attributs : les 3 provenant de la classe **"Preuve"**, et **"lieu"**, qui permet de savoir où l'objet a été trouvé.
 
-La classe "Echantillon" hérite de la classe "Preuve" et représente un échantillon. Elle contient 6 attributs : les 3 provenant de la classe "Preuve", "etat", qui permet de savoir si l'échantillon a déjà été analysé ou pas, "fichier", qui est un fichier contenant des informations sur l'échantillon, et "resultat", qui est le résultat de l'analyse.
+La classe **"Echantillon"** hérite de la classe **"Preuve"** et représente un échantillon. Elle contient 6 attributs : les 3 provenant de la classe **"Preuve"**, **"etat"**, qui permet de savoir si l'échantillon a déjà été analysé ou pas, **"fichier"**, qui est un fichier contenant des informations sur l'échantillon, et **"resultat"**, qui est le résultat de l'analyse.
 
 # Schéma d'architecture
 
