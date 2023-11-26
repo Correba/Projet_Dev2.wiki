@@ -13,3 +13,6 @@ Nous travaillerons également en parallèle sur l'ajout d'un système de chronol
 Pendant la dernière semaine (S13), nous finaliserons le projet en ajoutant les derniers détails et en corrigeant les éventuels bugs. Nous ferons également en sorte de terminer les tâches précédentes si nous avons pris du retard dans celles-ci.
 
 Nous allons essayer de bien répartir les tâches pour nous assurer d'avancer sur les fonctionnalités restantes de manière intelligente.
+
+# Organisation
+
