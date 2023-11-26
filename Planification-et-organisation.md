@@ -2,7 +2,7 @@
 
 ![Planning](https://github.com/Correba/Projet_Dev2/blob/main/planning.png)
 
-Dans le cadre de notre projet, nous avons déjà réalisé et validé le cahier des charges, le MVP et les diagrammes de classes UML ainsi que le schéma d'architecture.
+Dans le cadre de notre projet, nous avons déjà réalisé et validé le cahier des charges, le MVP et les diagrammes de classes UML et schéma d'architecture.
 
 Nous avons ajouté toutes les classes et leurs spécifications PRE/POST nécessaires pour notre projet. Nous les avons logiquement créées à partir de notre diagramme de classes UML. Nous allons donc régler les derniers détails et faire valider ces classes dans le courant de la S10.
 
